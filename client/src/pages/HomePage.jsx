@@ -15,8 +15,8 @@ function HomePage() {
             <div className="product">
               <div className="product-preview">
                 <img
-                  src="https://via.placeholder.com/250/250"
-                  alt="some product"
+                  src={product.image}
+                  alt={product.name}
                   width="250"
                   height="250"
                 />
